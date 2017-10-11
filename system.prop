@@ -101,11 +101,15 @@ persist.fuse_sdcard=true
 #
 ro.vendor.audio.sdk.ssr=false
 ##fluencetype can be "fluence" or "fluencepro" or "none"
-ro.vendor.audio.sdk.fluencetype=none
+ro.vendor.audio.sdk.fluencetype=fluencepro
 persist.vendor.audio.fluence.voicecall=false
 persist.vendor.audio.fluence.voicerec=false
 persist.vendor.audio.fluence.speaker=false
-persist.vendor.audio.fluence.audiorec=false
+persist.vendor.audio.fluence.audiorec=true
+
+#enable generic handset mic
+vendor.audio.apptype.multirec.enabled=1
+
 #Set for msm8953
 vendor.audio.tunnel.encode = false
 #Buffer size in kbytes for compress offload playback
