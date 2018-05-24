@@ -175,6 +175,9 @@ vidc.enc.disable_bframes=1
 vidc.dec.downscalar_width=1920
 vidc.dec.downscalar_height=1088
 
+#property to disable split mode
+vidc.disable.split.mode=1
+
 # Additional buffers shared between Camera and Video
 vidc.enc.dcvs.extra-buff-count=2
 
