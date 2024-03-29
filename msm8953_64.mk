@@ -296,7 +296,13 @@ PRODUCT_PACKAGES += \
     android.hardware.configstore@1.0-service
 
 PRODUCT_PACKAGES += wcnss_service
-
+PRODUCT_PACKAGES += android.hardware.bluetooth@1.0.vendor
+PRODUCT_PACKAGES += vendor.qti.hardware.btconfigstore@1.0.vendor
+PRODUCT_PACKAGES += vendor.qti.hardware.btconfigstore@2.0.vendor
+PRODUCT_PACKAGES += vendor.qti.hardware.fm@1.0.vendor
+PRODUCT_PACKAGES += com.dsi.ant@1.0.vendor
+PRODUCT_PACKAGES += vendor.qti.hardware.bluetooth_sar@1.0.vendor
+PRODUCT_PACKAGES += vendor.qti.hardware.bluetooth_sar@1.1.vendor
 # SF properties
 ifeq ($(call math_gt,$(SHIPPING_API_LEVEL),29),true)
 PRODUCT_PROPERTY_OVERRIDES += \
